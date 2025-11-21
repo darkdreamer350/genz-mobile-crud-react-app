@@ -1,0 +1,44 @@
+{
+  "mobiles": [
+    {
+      "brand": "iPhone",
+      "model": "17 Pro",
+      "price": 45000,
+      "storage": 512,
+      "color": "Black",
+      "inStock": true,
+      "imageUrl": "https://m.media-amazon.com/images/I/618vU2qKXQL._SX679_.jpg",
+      "id": "1"
+    },
+    {
+      "brand": "Samsung",
+      "model": "S25",
+      "price": 40000,
+      "storage": 512,
+      "color": "white",
+      "inStock": true,
+      "imageUrl": "https://m.media-amazon.com/images/I/4179exet8fL._SY300_SX300_QL70_FMwebp_.jpg",
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "brand": "Vivo",
+      "model": "V50",
+      "price": 25000,
+      "storage": 256,
+      "color": "Blue",
+      "inStock": true,
+      "imageUrl": "https://m.media-amazon.com/images/I/41C430pjMWL._SY300_SX300_QL70_FMwebp_.jpg"
+    },
+    {
+      "id": "a686",
+      "brand": "Motorola",
+      "model": "g85",
+      "price": 18000,
+      "storage": 256,
+      "color": "yellow",
+      "inStock": false,
+      "imageUrl": "https://m.media-amazon.com/images/I/61y2gkO89wL._SX569_.jpg"
+    }
+  ]
+}
